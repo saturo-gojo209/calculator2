@@ -1,0 +1,77 @@
+@import url('https://fonts.cdnfonts.com/css/free-medieval');
+body{
+  font-family: 'Free Medieval', serif;
+}
+#container{
+    width: 1000px;
+    height: 550px;
+    background-image: linear-gradient(teal,rgb(171, 153, 52));
+    margin: 20px auto;
+}
+#calculator{
+    width: 320px;
+    height: 520px;
+    background-color: black;
+    margin: 0 auto;
+    top: 20px;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 3px 3px 5px olivedrab;
+}
+#result{
+    height: 120px;
+}
+#history{
+    text-align: right;
+    height: 20px;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: lightslategrey;
+}
+#output{
+    text-align: right;
+    height: 60px;
+    margin: 10px 20px;
+    font-size: 30px;
+    color: white;
+}
+#keyboard{
+    height :400px;
+}
+.operator,.number,.empty{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius:50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+button:nth-child(17){
+    background-color: black;
+}
+button:nth-child(19){
+    background-color: black;
+}
+button:nth-child(4){
+    font-size: 20px;
+    background-color: rgba(0, 128, 0, 0.539);
+}
+button:nth-child(8){
+    font-size: 20px;
+    background-color: rgba(53, 212, 209, 0.539);
+}
+button:nth-child(12){
+    font-size: 20px;
+    background-color: rgba(93, 212, 53, 0.539);
+}
+button:nth-child(16){
+    font-size: 20px;
+    background-color: rgba(196, 53, 212, 0.539);
+}
+button:nth-child(20){
+    font-size: 20px;
+    background-color: rgba(199, 212, 53, 0.539);
+}
